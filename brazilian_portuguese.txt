@@ -4570,3 +4570,15 @@ Your duel against the bot starts!
 Bot challenge queue: you are {} of {}.
 == Fila do desafio do bot: você é {} de {}.
 
+
+Your duel against the bot starts! Every point you score pays {}, beating the bot pays {}.
+== Seu duelo contra o bot começa! Cada ponto que você marcar paga {}, vencer o bot paga {}.
+
+Your duel against the bot starts! Beating the bot pays {}.
+== Seu duelo contra o bot começa! Vencer o bot paga {}.
+
+Bot challenge queue: you are {} of {}. Reward: {} per point, {} for beating the bot.
+== Fila do desafio do bot: você é {} de {}. Recompensa: {} por ponto, {} por vencer o bot.
+
+Bot challenge queue: you are {} of {}. Reward: {} for beating the bot.
+== Fila do desafio do bot: você é {} de {}. Recompensa: {} por vencer o bot.

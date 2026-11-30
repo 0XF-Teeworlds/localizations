@@ -4617,3 +4617,15 @@ Your name will shimmer with pink
 
 Rainbow Name
 == Радужный ник
+
+Your duel against the bot starts! Every point you score pays {}, beating the bot pays {}.
+== Твоя дуэль с ботом начинается! Каждое твоё очко приносит {}, победа над ботом — {}.
+
+Your duel against the bot starts! Beating the bot pays {}.
+== Твоя дуэль с ботом начинается! Победа над ботом приносит {}.
+
+Bot challenge queue: you are {} of {}. Reward: {} per point, {} for beating the bot.
+== Очередь на бота: ты {} из {}. Награда: {} за очко, {} за победу над ботом.
+
+Bot challenge queue: you are {} of {}. Reward: {} for beating the bot.
+== Очередь на бота: ты {} из {}. Награда: {} за победу над ботом.
