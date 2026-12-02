@@ -4629,3 +4629,15 @@ Bot challenge queue: you are {} of {}. Reward: {} per point, {} for beating the 
 
 Bot challenge queue: you are {} of {}. Reward: {} for beating the bot.
 == Очередь на бота: ты {} из {}. Награда: {} за победу над ботом.
+
+Map progress
+== Прогресс карты
+
+Map progress: {}
+== Прогресс карты: {}
+
+on
+== вкл
+
+off
+== выкл

@@ -4582,3 +4582,15 @@ Bot challenge queue: you are {} of {}. Reward: {} per point, {} for beating the 
 
 Bot challenge queue: you are {} of {}. Reward: {} for beating the bot.
 == Fila do desafio do bot: você é {} de {}. Recompensa: {} por vencer o bot.
+
+Map progress
+== Progresso do mapa
+
+Map progress: {}
+== Progresso do mapa: {}
+
+on
+== ligado
+
+off
+== desligado
